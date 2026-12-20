@@ -3,5 +3,10 @@
     "package": "annsearchR",
     "url": "https://github.com/bixverse/annsearchR",
     "branch": "*release"
+  },
+  {
+    "package": "genewalkR",
+    "url": "https://github.com/bixverse/genewalkR",
+    "branch": "*release"
   }
 ]
