@@ -20,6 +20,7 @@ install.packages(
 |---|---|
 | [annsearchR](https://github.com/bixverse/annsearchR) | Fast approximate nearest neighbour search |
 | [genewalkR](https://github.com/bixverse/genewalkR) | Graph diffusion, node2vec, metapath2vec and GeneWalk |
+| [manifoldsR](https://github.com/bixverse/manifoldsR) | Fast low-dimensional embeddings and clustering |
 
 Everything tracks `*release`. The repos auto-tag on a DESCRIPTION version bump
 gated behind a green R-CMD-check, so the universe only moves when a version has
