@@ -8,5 +8,10 @@
     "package": "genewalkR",
     "url": "https://github.com/bixverse/genewalkR",
     "branch": "*release"
+  },
+  {
+    "package": "manifoldsR",
+    "url": "https://github.com/bixverse/manifoldsR",
+    "branch": "*release"
   }
 ]
