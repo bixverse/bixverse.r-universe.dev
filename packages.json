@@ -1,5 +1,10 @@
 [
   {
+    "package": "bixverse",
+    "url": "https://github.com/bixverse/bixverse",
+    "branch": "*release"
+  },
+  {
     "package": "annsearchR",
     "url": "https://github.com/bixverse/annsearchR",
     "branch": "*release"
