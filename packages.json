@@ -13,5 +13,10 @@
     "package": "manifoldsR",
     "url": "https://github.com/bixverse/manifoldsR",
     "branch": "*release"
+  },
+  {
+    "package": "devforge",
+    "url": "https://github.com/bixverse/devforge",
+    "branch": "*release"
   }
 ]
