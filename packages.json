@@ -5,6 +5,11 @@
     "branch": "*release"
   },
   {
+    "package": "bixverse.gpu",
+    "url": "https://github.com/bixverse/bixverse.gpu",
+    "branch": "*release"
+  },
+  {
     "package": "annsearchR",
     "url": "https://github.com/bixverse/annsearchR",
     "branch": "*release"
